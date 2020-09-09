@@ -1,0 +1,1 @@
+Welcome to page 2 of this wiki. You were brought here by a hyperlink from the first page of this wiki.
